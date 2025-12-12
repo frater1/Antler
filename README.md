@@ -163,4 +163,5 @@ The grammar allows files to end with or without a trailing newline.
 
 ## Author
 
-Project Deliverable 3 - Python Subset Parser
+Jack Frater
+
